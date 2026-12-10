@@ -7,7 +7,7 @@
   "source": "psalm-18",
   "series": "psalms",
   "language": "uk",
-  "style": null,
+  "style": "youth-worship-pop-rock",
   "variants": [
     {
       "id": "a",
@@ -53,9 +53,14 @@
       "id": "i",
       "style": "chris-tomlin",
       "angle": "свидетель обращает благодарность к Богу перед народами"
+    },
+    {
+      "id": "j",
+      "style": "youth-worship-pop-rock",
+      "angle": "текст варианта C в выбранном владельцем стиле Youth Worship Pop-Rock"
     }
   ],
-  "chosen_variant": null,
+  "chosen_variant": "j",
   "suno_takes": 6,
   "stage_history": [
     {
