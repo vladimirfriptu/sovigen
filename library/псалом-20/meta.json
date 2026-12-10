@@ -1,0 +1,48 @@
+{
+  "meta_version": 3,
+  "title": "Псалом 20",
+  "slug": "псалом-20",
+  "stage": "prompted",
+  "created": "2026-12-10",
+  "source": "psalm-20",
+  "series": "psalms",
+  "language": "uk",
+  "style": null,
+  "variants": [
+    {
+      "id": "a",
+      "style": "intimate-folk",
+      "angle": "камерный ансамбль: гитара, пианино, флейта и перкуссия"
+    },
+    {
+      "id": "b",
+      "style": "youth-brass",
+      "angle": "молодёжный ансамбль с трубой и валторной"
+    },
+    {
+      "id": "c",
+      "style": "cinematic-orchestral",
+      "angle": "симфонический оркестр и хор"
+    }
+  ],
+  "chosen_variant": null,
+  "suno_takes": 0,
+  "stage_history": [
+    {
+      "stage": "idea",
+      "at": "2026-12-10"
+    },
+    {
+      "stage": "brief",
+      "at": "2026-12-10"
+    },
+    {
+      "stage": "lyrics",
+      "at": "2026-12-10"
+    },
+    {
+      "stage": "prompted",
+      "at": "2026-12-10"
+    }
+  ]
+}
