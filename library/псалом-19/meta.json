@@ -2,12 +2,12 @@
   "meta_version": 3,
   "title": "Псалом 19",
   "slug": "псалом-19",
-  "stage": "prompted",
+  "stage": "recorded",
   "created": "2026-11-08",
   "source": "psalm-19",
   "series": "psalms",
   "language": "uk",
-  "style": null,
+  "style": "king-and-country",
   "variants": [
     {
       "id": "a",
@@ -40,7 +40,7 @@
       "angle": "наблюдатель следует за солнцем и замечает свет наставления"
     }
   ],
-  "chosen_variant": null,
+  "chosen_variant": "f",
   "suno_takes": 0,
   "stage_history": [
     {
@@ -58,6 +58,10 @@
     {
       "stage": "prompted",
       "at": "2026-11-08"
+    },
+    {
+      "stage": "recorded",
+      "at": "2026-12-10"
     }
   ]
 }
