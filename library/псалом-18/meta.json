@@ -2,7 +2,7 @@
   "meta_version": 3,
   "title": "Псалом 18",
   "slug": "псалом-18",
-  "stage": "recorded",
+  "stage": "pre-published",
   "created": "2026-11-02",
   "source": "psalm-18",
   "series": "psalms",
@@ -82,6 +82,15 @@
     {
       "stage": "recorded",
       "at": "2026-12-10"
+    },
+    {
+      "stage": "ready",
+      "at": "2026-12-10"
+    },
+    {
+      "stage": "pre-published",
+      "at": "2026-12-10"
     }
-  ]
+  ],
+  "video_style": "static"
 }

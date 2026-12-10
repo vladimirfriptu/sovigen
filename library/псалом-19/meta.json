@@ -2,7 +2,7 @@
   "meta_version": 3,
   "title": "Псалом 19",
   "slug": "псалом-19",
-  "stage": "recorded",
+  "stage": "pre-published",
   "created": "2026-11-08",
   "source": "psalm-19",
   "series": "psalms",
@@ -62,6 +62,15 @@
     {
       "stage": "recorded",
       "at": "2026-12-10"
+    },
+    {
+      "stage": "ready",
+      "at": "2026-12-10"
+    },
+    {
+      "stage": "pre-published",
+      "at": "2026-12-10"
     }
-  ]
+  ],
+  "video_style": "static"
 }
