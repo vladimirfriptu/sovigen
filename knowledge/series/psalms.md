@@ -43,6 +43,7 @@
 | 18 | `псалом-18` | published | youth-worship-pop-rock |
 | 19 | `псалом-19` | pre-published | [[styles/king-and-country]] |
 | 20 | `псалом-20` | prompted | ещё не выбран |
+| 21 | `псалом-21` | prompted | festive-folk-anthem |
 | ? | `не-меч-і-не-спис` | published | не записан |
 | ? | `ти-спинив-сонце` | published | не записан |
 | ? | `війна-царів` | published | не записан |
@@ -70,4 +71,4 @@
 
 | Псалом | Стиль | Заметка |
 |---|---|---|
-| 21 | | |
+| 22 | | |

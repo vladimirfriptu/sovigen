@@ -1,0 +1,38 @@
+{
+  "meta_version": 3,
+  "title": "Псалом 21",
+  "slug": "псалом-21",
+  "stage": "prompted",
+  "created": "2026-12-25",
+  "source": "psalm-21",
+  "series": "psalms",
+  "language": "uk",
+  "style": null,
+  "variants": [
+    {
+      "id": "a",
+      "style": "festive-folk-anthem",
+      "angle": "праздничный народный гимн с хоровым финалом"
+    }
+  ],
+  "chosen_variant": null,
+  "suno_takes": 0,
+  "stage_history": [
+    {
+      "stage": "idea",
+      "at": "2026-12-25"
+    },
+    {
+      "stage": "brief",
+      "at": "2026-12-25"
+    },
+    {
+      "stage": "lyrics",
+      "at": "2026-12-25"
+    },
+    {
+      "stage": "prompted",
+      "at": "2026-12-25"
+    }
+  ]
+}
